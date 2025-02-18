@@ -1,5 +1,7 @@
 import requests
 
+import utils.transport
+import utils.session
 def get_weather_data(api_key, location):
     url = f"http://api.openweathermap.org/data/2.5/weather?q={location}&appid={api_key}&units=imperial"
     response = requests.get(url)
